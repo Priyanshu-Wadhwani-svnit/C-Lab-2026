@@ -5,7 +5,7 @@ int main (){
 	
 	FILE *fp;
 	int ch;
-	fp = fopen("Q_97_file.txt","r");
+	fp = fopen("Q_99_file.txt","r");
 	int count =0;
 	if (fp != NULL)
 {		
