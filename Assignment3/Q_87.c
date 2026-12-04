@@ -2,6 +2,7 @@
 #include<stdio.h>
 int main()
 {	
+	printf("Enter 5 Names:\n");
 	char name_array[5][100];
 	char tamp[100];
 	for(int i=0;i<5;i++){
