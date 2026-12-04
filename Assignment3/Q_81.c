@@ -25,6 +25,6 @@ int main()
 		i++;
 	}
 	
-	printf("\n\n\n\n\nIn the given string the number of lower case characters are %d and upper case letters are %d. The number of digits are %d and number of special symbols are %d",lower_count,upper_count,digit_count,special_count);
+	printf("\n\nIn the given string the number of lower case characters are %d and upper case letters are %d. The number of digits are %d and number of special symbols are %d",lower_count,upper_count,digit_count,special_count);
 	return 0;
 }
