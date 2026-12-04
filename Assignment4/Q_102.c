@@ -8,7 +8,7 @@ int main() {
 
     fp = fopen("Q_102.txt", "r");
     if (fp == NULL) {
-        printf("Error: Could not open file.\n");
+        printf("Error!!");
         return 1;
     }
 
