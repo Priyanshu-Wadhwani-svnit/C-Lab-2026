@@ -17,7 +17,7 @@ int main()
 			}
 		}
 	}
-	
+		printf("\nAfter Sorting:\n");
 	for(int i=0;i<5;i++){
 		puts(name_array[i]);
 	}
